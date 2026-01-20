@@ -17,4 +17,4 @@ https://preferred-tempo-program.onrender.com
 The source code for this study is maintained in a private repository and is available on request for academic review or collaboration.
 
 ## Contact
-For questions or access requests, contact: scott.leimroth@gmail.com
+For questions or access requests, contact: srl285@uowmail.edu.au
